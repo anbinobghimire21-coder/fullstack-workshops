@@ -1,5 +1,6 @@
 <?php
 
+require 'auth_check.php';
 require __DIR__ . '/connect.php';
 
 $errors = [];
@@ -136,6 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <li><a href="index.php#resources">Resources</a></li>
       <li><a href="index.php#media">Media</a></li>
       <li><a href="index.php#news">News</a></li>
+      <li><a href="logout.php">Logout</a></li>
     </ul>
   </nav>
 
